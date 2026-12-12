@@ -1,0 +1,25 @@
+/**
+ 
+@name King Potato
+@author King Potato
+@description Minecraft inspired Discord theme
+@version 1.0.0*/
+
+:root {
+    --background-primary: #21180f;
+    --background-secondary: #302316;
+    --background-secondary-alt: #382819;
+    --background-tertiary: #49321d;
+    --text-normal: #f0dfbd;
+    --brand-experiment: #d9a441;
+    --header-primary: #f5d28a;
+}
+
+/* Custom background */
+
+body {
+    background-image: url("https://github.com/Potato-Crown/KingPotatoAsset/blob/main/King%20Potato%20MC.png") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-attachment: fixed !important;
+}
